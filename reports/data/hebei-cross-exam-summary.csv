@@ -1,0 +1,20 @@
+﻿metric,value
+roster_n,265
+unique_name_matches,216
+complete_pair_n,214
+ambiguous_name_n,2
+no_csp_award_name_n,47
+matched_but_missing_noip_score_n,2
+csp_award_vs_score_table_mismatch_n,18
+csp_mean,126.48130841121495
+noip_mean,86.19626168224299
+pearson_r,0.7165642004728131
+spearman_rho,0.7047296653161605
+lowess_frac,0.5
+lowess_robust_iterations,2
+lowess_residual_mad,25.008659784310176
+local_csp_ge_200_n,54
+local_spearman_rho,0.542688457395993
+csp_source,CCF 2026 CSP-S official award list total score
+noip_source,LemonLime local-evaluation ranking.csv
+matching_rule,same normalized name; each exam score joined by its own candidate ID

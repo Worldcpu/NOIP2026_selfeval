@@ -1,0 +1,27 @@
+{
+  "watcher_points": 746,
+  "watcher_task_groups": 198,
+  "same_task": {
+    "TLEWA": 272,
+    "TLE": 362,
+    "neither": 68,
+    "WA": 44
+  },
+  "point_order": {
+    "before_TLE+after_TLE+": 237,
+    "before_TLE+": 67,
+    "before_TLE+before_WA+after_TLE+": 155,
+    "after_TLE+": 58,
+    "before_TLE+before_WA+": 33,
+    "before_TLE+after_TLE+after_WA+": 7,
+    "after_TLE+after_WA+": 4,
+    "before_WA+after_TLE+": 36,
+    "before_WA+": 43,
+    "none": 68,
+    "before_TLE+before_WA+after_TLE+after_WA+": 14,
+    "before_TLE+after_WA+": 5,
+    "before_TLE+before_WA+after_WA+": 12,
+    "before_WA+after_TLE+after_WA+": 6,
+    "before_WA+after_WA+": 1
+  }
+}

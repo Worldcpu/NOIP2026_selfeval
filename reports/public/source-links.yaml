@@ -1,0 +1,9 @@
+# External source package placeholders. Candidate source files are not stored here.
+packages: []
+# - name: noip2026-submissions
+#   url: <TO-BE-FILLED>
+#   retrieved: <YYYY-MM-DD>
+#   version: <TO-BE-FILLED>
+#   sha256: <TO-BE-FILLED>
+#   permission: <TO-BE-FILLED>
+#   extraction: <TO-BE-FILLED>

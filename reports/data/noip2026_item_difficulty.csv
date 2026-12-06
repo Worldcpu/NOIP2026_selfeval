@@ -1,0 +1,5 @@
+﻿item,field,level,color,max_score,n,mean,median,score_rate,zero_rate,full_rate,watcher_policy
+T1,chord,普及,#E07A3F,100,9853,76.28996244798539,100.0,0.7628996244798538,0.04333705470415102,0.5622652999086573,Watcher/CANNOT_RUN test point contributes 0; status retained separately
+T2,brave,省选,#7656A3,100,9853,31.986197097330763,36.0,0.3198619709733076,0.24033289353496398,0.026996853750126865,Watcher/CANNOT_RUN test point contributes 0; status retained separately
+T3,bird,NOI,#3A506B,100,9853,2.0740891099157617,0.0,0.020740891099157617,0.7849385973815082,0.00324774180452654,Watcher/CANNOT_RUN test point contributes 0; status retained separately
+T4,bomb,NOI+/CTSC,#0B132B,40,9853,0.1347812848878514,0.0,0.0033695321221962854,0.9889373794783315,0.000811935451131635,Watcher/CANNOT_RUN test point contributes 0; status retained separately

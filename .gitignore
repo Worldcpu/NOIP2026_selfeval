@@ -1,0 +1,17 @@
+# Local/private inputs are intentionally not part of this publication.
+/data/
+/selfeval/
+/tmp/
+/tools/
+/source/
+**/__pycache__/
+*.py[cod]
+*.log
+*.html
+*.zip
+*.rar
+*.7z
+*.exe
+*.DS_Store
+
+/.duplicate-captions/

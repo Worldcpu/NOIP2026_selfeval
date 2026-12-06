@@ -1,0 +1,69 @@
+{
+  "source": "LemonLime result export (original HTML not published)",
+  "ranking_rows": 9853,
+  "contestant_blocks": 9853,
+  "candidate_task_rows": 39412,
+  "testpoint_rows": 736530,
+  "message_rows": 262728,
+  "watcher_message_rows": 746,
+  "point_status_counts": {
+    "AC": 234568,
+    "WA": 232561,
+    "RE": 47603,
+    "TLE": 185103,
+    "MLE": 11024,
+    "FILE_ERROR": 23952,
+    "OTHER": 973,
+    "CANNOT_RUN": 746
+  },
+  "task_summary": {
+    "bird": {
+      "tasks": 9853,
+      "programs": 7705,
+      "AC": 5109,
+      "WA": 87323,
+      "TLE": 46493,
+      "MLE": 9180,
+      "RE": 22346,
+      "CANNOT_RUN": 6,
+      "FILE_ERROR": 9389,
+      "MISSING": 2148
+    },
+    "bomb": {
+      "tasks": 9853,
+      "programs": 5713,
+      "AC": 332,
+      "WA": 80191,
+      "TLE": 20780,
+      "MLE": 291,
+      "RE": 11502,
+      "CANNOT_RUN": 32,
+      "FILE_ERROR": 11890,
+      "MISSING": 4140
+    },
+    "brave": {
+      "tasks": 9853,
+      "programs": 9726,
+      "AC": 78790,
+      "WA": 36660,
+      "TLE": 105153,
+      "MLE": 1150,
+      "RE": 12037,
+      "CANNOT_RUN": 620,
+      "FILE_ERROR": 1828,
+      "MISSING": 127
+    },
+    "chord": {
+      "tasks": 9853,
+      "programs": 9828,
+      "AC": 150337,
+      "WA": 28387,
+      "TLE": 12677,
+      "MLE": 403,
+      "RE": 1718,
+      "CANNOT_RUN": 88,
+      "FILE_ERROR": 845,
+      "MISSING": 25
+    }
+  }
+}
